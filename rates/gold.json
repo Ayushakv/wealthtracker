@@ -2,11 +2,11 @@
   "source": "5paisa",
   "city": "Hyderabad",
   "url": "https://www.5paisa.com/commodity-trading/gold/hyderabad",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "perGram": {
     "18": 10305,
-    "22": 11654,
-    "24": 12714
+    "22": 12100,
+    "24": 13200
   },
-  "checkedAt": "2026-12-05T12:14:05.305Z"
+  "checkedAt": "2026-12-05T20:41:48.108Z"
 }
